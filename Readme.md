@@ -1,4 +1,6 @@
-\[./Good-Technical-Lead.md](Good Technical Lead)
+\[Good Technical Lead](./Good-Technical-Lead.md)
 
-\[./Security-STIDR.md](Security - STIDR Methodology)
+\[Security - STIDR Methodology](./Security-STIDR.md)
+
+
 
